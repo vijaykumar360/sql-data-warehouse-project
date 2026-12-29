@@ -17,14 +17,14 @@ This project involves:
 - **[Notion project steps](https://app.notion.com/p/Data-Warehouse-Project-43803bc59d618097b0d6da76fa8121ef):** Every phase and task of the project.
 
 ---
-## 🚀 Project Requirements
+<!-- ## 🚀 Project Requirements -->
 
-## Building the Data Warehouse (Data Engineering)
+<!-- ## Building the Data Warehouse (Data Engineering) -->
 
-### Objective
+## Objective
 Develop a modern data warehouse using SQL Server to consolidate sales data, enabling analytical reporting and informed decision-making.
 
-### Specifications
+## Specifications
 - **Data Sources**: Import data from two source systems (ERP and CRM) provided as CSV files.
 - **Data Quality**: Cleanse and resolve data quality issues prior to analysis.
 - **Integration**: Combine both sources into a single, user-friendly data model designed for analytical queries.
@@ -32,7 +32,7 @@ Develop a modern data warehouse using SQL Server to consolidate sales data, enab
 - **Documentation**: Provide clear documentation of the data model to support both business stakeholders and analytics teams.
 
 ---
-
+<!-- 
 ## BI: Analytics & Reporting (Data Analysis)
 
 ### Objective
@@ -43,7 +43,7 @@ Develop SQL-based analytics to deliver detailed insights into:
 
 These insights empower stakeholders with key business metrics, enabling strategic decision-making.
 
----
+--- -->
 ## 🏗️ Data Architecture
 
 The data architecture for this project follows Medallion Architecture **Bronze**, **Silver**, and **Gold** layers:
