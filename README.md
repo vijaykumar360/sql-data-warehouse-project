@@ -12,9 +12,9 @@ This project involves:
 ---
 ## 🛠️ Important Links & Tools
 
-- **[SQL Server](https://www.microsoft.com/en-in/sql-server/sql-server-downloads) & [SSMS](https://learn.microsoft.com/en-us/ssms/install/install):** to build the data warehouse, develop ETL pipelines, and model the Medallion architecture (Bronze, Silver, and Gold layers).
-- **[draw.io](https://www.drawio.com/):** to draw the architecture and the data model.
-- **[Notion project steps](https://app.notion.com/p/Data-Warehouse-Project-43803bc59d618097b0d6da76fa8121ef):** every phase and task of the project.
+- **[SQL Server](https://www.microsoft.com/en-in/sql-server/sql-server-downloads) & [SSMS](https://learn.microsoft.com/en-us/ssms/install/install):** To build the data warehouse, develop ETL pipelines, and model the Medallion architecture (Bronze, Silver, and Gold layers).
+- **[draw.io](https://www.drawio.com/):** To draw the architecture and the data model.
+- **[Notion project steps](https://app.notion.com/p/Data-Warehouse-Project-43803bc59d618097b0d6da76fa8121ef):** Every phase and task of the project.
 
 ---
 ## 🚀 Project Requirements
