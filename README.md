@@ -12,6 +12,12 @@ This project involves:
 2. **ETL pipelines:** Extracting, transforming, and loading data from source systems into the warehouse.
 3. **Data Modeling:** Developing fact and dimension tables optimized for analytical queries.
 4. **Analytics & Reporting:** Creating SQL based reports and dashboards for actionable insights.
+---
+## 🛠️ Important Links & Tools
+
+- **[SQL Server](https://www.microsoft.com/en-in/sql-server/sql-server-downloads) & [SSMS](https://learn.microsoft.com/en-us/ssms/install/install):** to build the data warehouse, develop ETL pipelines, and model the Medallion architecture (Bronze, Silver, and Gold layers).
+- **[draw.io](https://www.drawio.com/):** to draw the architecture and the data model.
+- **[Notion project steps](https://app.notion.com/p/Data-Warehouse-Project-43803bc59d618097b0d6da76fa8121ef):** every phase and task of the project.
 
 ---
 ## 🚀 Project Requirements
@@ -59,10 +65,13 @@ data-warehouse-project/
 ├── datasets/                           # Raw datasets used for the project (ERP and CRM data)
 │
 ├── docs/                               # Project documentation and architecture details
+│   ├── ETL.png                         # Diagram showing all different techniques and methods of ETL
+│   ├── data_architecture.png           # High-level Medallion architecture diagram (Bronze, Silver, Gold layers)
 │   ├── data_catalog.md                 # Catalog of datasets, including field descriptions and metadata
-│   ├── data_flow.drawio                # Draw.io file for the data flow diagram
-│   ├── data_models.drawio              # Draw.io file for data models (star schema)
-│   └── naming-conventions.md           # Consistent naming guidelines for tables, columns, and files
+│   ├── data_flow.png                   # Data lineage diagram illustrating data movement from sources to Gold layer
+│   ├── data_integration.png            # Entity-relationship diagram showing how CRM and ERP source tables are related
+│   ├── data_model.png                  # Star schema data model diagram for gold layer
+│   └── naming_conventions.md           # Consistent naming guidelines for tables, columns, and files
 │
 ├── scripts/                            # SQL scripts for ETL and transformations
 │   ├── bronze/                         # Scripts for extracting and loading raw data
