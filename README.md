@@ -1,4 +1,4 @@
-# Data Warehouse and Analytics Project
+# Modern SQL Data Warehouse Project
 A complete data engineering and data warehousing solution built using SQL Server. In this project, I designed and built a data warehouse from scratch—ingesting raw ERP and CRM CSV datasets, automating data cleansing via T-SQL Stored Procedures, and modeling business-ready Star Schema Views to support downstream analytics and BI reporting.
 
 ---
