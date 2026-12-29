@@ -1,7 +1,17 @@
-# sql-data-warehouse-project
+# Data Warehouse and Analytics Project
 Welcome to the **Data Warehouse and Analytics Project** repository!
 
 This Project demonstrates a comprehensive data warehousing and analytics solution, from building a data warehouse to generating actionable insights. Designed as a portfolio project that highlights industry best practices in data engineering and analytics.
+
+---
+## 📖 Project Overview
+
+This project involves:
+
+1. **Data architecture:** Designing a Modern Data Warehouse Using Medallion Architecture **Bronze**, **Silver**, **Gold** layers.
+2. **ETL pipelines:** Extracting, transforming, and loading data from source systems into the warehouse.
+3. **Data Modeling:** Developing fact and dimension tables optimized for analytical queries.
+4. **Analytics & Reporting:** Creating SQL based reports and dashboards for actionable insights.
 
 ---
 # Project Requirements
